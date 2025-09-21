@@ -1,0 +1,38 @@
+{
+  "name": "n8n-nodes-random",
+  "version": "1.0.0",
+  "description": "A custom n8n node to generate a true random number using Random.org",
+  "keywords": [
+    "n8n-community-node-package"
+  ],
+  "license": "MIT",
+  "homepage": "",
+  "author": {
+    "name": "Lucas Xavier",
+    "email": "lucasxbitencourt77@gmail.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lucasutx/n8n-random-challenge"
+  },
+  "main": "dist/Random.node.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "nodes": [
+      "dist/Random.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.17",
+    "n8n-core": "^1.0.0",
+    "n8n-workflow": "^1.0.0",
+    "typescript": "~5.3.3"
+  }
+}
